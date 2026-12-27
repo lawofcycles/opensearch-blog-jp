@@ -86,6 +86,7 @@
  "introduce-bitmap-filtering-feature": "opensearch-bitmap-filtering-feature",
  "introducing-a-neural-sparse-two-phase-algorithm": "opensearch-neural-sparse-two-phase",
  "introducing-agentic-search-in-opensearch-transforming-data-interaction-through-natural-language": "introducing-agentic-search",
+ "introducing-llm-as-a-judge-scaling-search-relevance-evaluation-with-ai": "introducing-llm-as-a-judge-scaling-search",
  "introducing-mcp-in-opensearch": "37f063bd458c1b",
  "introducing-memory-retention-for-agentic-memory-in-opensearch": "introducing-memory-retention-for-agentic-memory",
  "introducing-new-opensearch-sparse-and-dense-retrieval-models": "introducing-new-opensearch-sparse-and-dense",
