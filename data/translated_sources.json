@@ -30,6 +30,7 @@
  "boost-search-relevance-with-late-interaction-models": "opensearch-late-interaction-models",
  "boost-vector-search-with-css": "opensearch-vector-search-css-boost",
  "boosting-k-nn-exact-search": "opensearch-knn-exact-search-performance",
+ "boosting-opensearch-development-on-macos-with-apple-silicon": "boosting-opensearch-development-on-macos-with",
  "breaking-the-single-thread-bottleneck-concurrent-vector-graph-construction-in-opensearch": "opensearch-concurrent-vector-graph-construction",
  "bridging-the-gap-recapping-the-launch-of-opensearch-long-term-support-lts": "bridging-the-gap-recapping-the-launch-of",
  "bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open": "bring-your-opensearch-story-to-berlin-the",
