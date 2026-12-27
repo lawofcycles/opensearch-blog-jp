@@ -61,6 +61,7 @@
  "error-log-fielddata-is-disabled-on-text-fields-by-default": "error-log-fielddata-is-disabled-on-text-fields-by",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
  "error-log-max-virtual-memory-areas-vm-max_map_count-is-too-low": "error-log-max-virtual-memory-areas-vm-max_map",
+ "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-xcontentparseexception-the-malformed-json": "error-log-xcontentparseexception-the-malformed",
  "evaluating-agentic-search-in-opensearch": "evaluating-agentic-search-in-opensearch",
