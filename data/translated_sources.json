@@ -58,6 +58,7 @@
  "error-log-cluster-state-update-task-timed-out": "error-log-cluster-state-update-task-timed-out",
  "error-log-connection-refused-the-locked-door": "error-log-connection-refused-the-locked-door",
  "error-log-connecttimeoutexception-the-connection-that-never-was": "error-log-connecttimeoutexception-the-connection",
+ "error-log-courier-fetch-xxx-of-yyy-shards-failed-the-dashboard-search-failure": "error-log-courier-fetch-xxx-of-yyy-shards-failed",
  "error-log-disk-high-watermark-exceeded-the-final-warning": "error-log-disk-high-watermark-exceeded-the-final",
  "error-log-documentmissingexception-the-update-that-found-nothing": "error-log-documentmissingexception-the-update",
  "error-log-failed-to-obtain-node-lock-node-is-already-locked": "error-log-failed-to-obtain-node-lock-node-is",
