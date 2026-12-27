@@ -98,6 +98,7 @@
  "customer-experience-outcomes": "customer-experience-outcomes",
  "dashboards-plugins-intro": "dashboards-plugins-intro",
  "dashboards-usability-snapshot": "dashboards-usability-snapshot",
+ "data-into-opensearch": "data-into-opensearch",
  "data-prepper-1-2-1-performance-testing": "data-prepper-1-2-1-performance-testing",
  "data-prepper-2-13-brings-native-opensearch-data-streams-and-prometheus-integration": "opensearch-data-prepper-2-13-release",
  "data-prepper-2-15-brings-apache-iceberg-ingestion-and-prometheus-metrics-support": "data-prepper-2-15-brings-apache-iceberg-ingestion",
