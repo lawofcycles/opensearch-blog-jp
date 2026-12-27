@@ -57,6 +57,7 @@
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
  "error-blog-concurrentsnapshotexecutionexception-the-snapshot-collision": "error-blog-concurrentsnapshotexecutionexception",
  "error-log-all-shards-failed-the-misleading-error": "error-log-all-shards-failed-the-misleading-error",
+ "error-log-authentication-failed-for-a-specific-user-the-login-failure": "error-log-authentication-failed-for-a-specific",
  "error-log-authorizationexception-user-lacks-permissions-the-access-denied-error": "error-log-authorizationexception-user-lacks",
  "error-log-bulkindexerror-the-batch-failure": "error-log-bulkindexerror-the-batch-failure",
  "error-log-circuit_breaking_exception-data-too-large": "error-log-circuit_breaking_exception-data-too",
