@@ -75,6 +75,7 @@
  "error-log-fielddata-is-disabled-on-text-fields-by-default": "error-log-fielddata-is-disabled-on-text-fields-by",
  "error-log-http-429-too-many-requests-and-esrejectedexecutionexception-overloaded-cluster": "error-log-http-429-too-many-requests-and",
  "error-log-illegal-argument-exception-text-fields-are-not-optimised": "error-log-illegal-argument-exception-text-fields",
+ "error-log-index_not_found_exception-the-missing-index": "error-log-index_not_found_exception-the-missing",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
  "error-log-invalidindexnameexception-the-illegal-name": "error-log-invalidindexnameexception-the-illegal",
  "error-log-mapper_parsing_exception-the-wrong-data-type-error": "error-log-mapper_parsing_exception-the-wrong-data",
