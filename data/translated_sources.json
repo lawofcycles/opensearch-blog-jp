@@ -83,6 +83,7 @@
  "error-log-repositorymissingexception-the-lost-snapshot-location": "error-log-repositorymissingexception-the-lost",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-scriptexception-the-painless-script-error": "error-log-scriptexception-the-painless-script",
+ "error-log-search_phase_execution_exception-the-vague-search-failure": "error-log-search_phase_execution_exception-the",
  "error-log-shardnotavailableexception-no-such-shard": "error-log-shardnotavailableexception-no-such-shard",
  "error-log-snapshotfailedexception-the-backup-that-broke": "error-log-snapshotfailedexception-the-backup-that",
  "error-log-sockettimeoutexception-read-timed-out-the-unresponsive-client": "error-log-sockettimeoutexception-read-timed-out",
