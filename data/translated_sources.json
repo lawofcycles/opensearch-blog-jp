@@ -428,6 +428,7 @@
  "semantic-search-solutions": "semantic-search-solutions",
  "session-spotlight-opensearchcon-keynote": "session-spotlight-opensearchcon-keynote",
  "sessions-at-reinvent": "sessions-at-reinvent",
+ "setup-multinode-cluster-kubernetes": "setup-multinode-cluster-kubernetes",
  "shard-indexing-backpressure-in-opensearch": "shard-indexing-backpressure-in-opensearch",
  "similar-document-search": "similar-document-search",
  "single-pane-of-glass-for-all-your-telemetry-the-opensearch-observability-stack": "single-pane-of-glass-for-all-your-telemetry-the",
