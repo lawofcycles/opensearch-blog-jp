@@ -363,6 +363,7 @@
  "optimizing-opensearch-with-fp16-quantization": "opensearch-fp16-quantization-optimization",
  "optimizing-remote-model-throughput-in-opensearch": "optimizing-remote-model-throughput-in-opensearch",
  "oracle-cloud-infrastructure-search-service": "oracle-cloud-infrastructure-search-service",
+ "partner-highlight-titaniam-byok": "partner-highlight-titaniam-byok",
  "performance-improvment-hybrid-query-215": "opensearch-hybrid-query-performance-215",
  "performance-optimizations-for-the-opensearch-security-layer": "opensearch-security-layer-perf-opt",
  "personalized-ranking-with-self-managed-opensearch": "personalized-ranking-with-self-managed-opensearch",
