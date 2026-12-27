@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Translate every untranslated OpenSearch blog post, headless.
 
-Publishing is done by scripts/release.py, which posts within Zenn's
-24-hour rate limit. This script calls it before and after translating.
+Every translated article is pushed to main at once. Zenn skips articles over
+its 24-hour posting limit; scripts/release.py re-posts those a few per day.
 
 For each post: fetch -> translator -> check -> reviewer -> (fixer -> check)* ->
 publish. Agents run through `kiro-cli chat --no-interactive`. The article's
@@ -107,7 +107,7 @@ def process(url):
     if cp.get("status") in ("pushed", "committed"):
         return slug, "already published"
     if cp.get("status") == "ready":
-        return slug, "ready"
+        return slug, push_article(slug)
     if cp.get("attempts", 0) >= MAX_ATTEMPTS:
         return slug, "skipped (max attempts)"
     cp["attempts"] = cp.get("attempts", 0) + 1
@@ -155,7 +155,18 @@ def process(url):
         return slug, "FAILED (check errors remain)"
 
     cp = load_checkpoint(slug); cp["status"] = "ready"; save_checkpoint(slug, cp)
-    return slug, "ready"
+    return slug, push_article(slug)
+
+
+def push_article(slug):
+    """Commit and push to main. Zenn may skip it over its 24h limit;
+    scripts/release.py re-posts skipped articles a few per day."""
+    with open(ROOT / "work" / ".publish.lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        p = run([PY, "scripts/publish.py", "--slug", slug])
+    if load_checkpoint(slug).get("status") != "pushed":
+        raise RuntimeError(f"publish failed: {(p.stdout or '')[-800:]}")
+    return "pushed"
 
 
 def release():
@@ -234,8 +245,8 @@ def main():
             slug, status = fut.result()
             results[futs[fut]] = status
             log(f"{slug}: {status}")
-    ok = sum(1 for s in results.values() if s == "ready")
-    log(f"done: ready {ok}/{len(urls)}")
+    ok = sum(1 for s in results.values() if s == "pushed")
+    log(f"done: pushed {ok}/{len(urls)}")
     release()
 
 

@@ -5,11 +5,11 @@ Zenn caps how many articles one account can post in the last 24 hours
 (https://zenn.dev/faq/rate-limit). Articles pushed over the cap are skipped by
 the Zenn deploy and stay 404 until their file changes again. So:
 
-  * scripts/auto.py only translates and marks work/<slug> as "ready".
-  * This script posts at most QUOTA articles per rolling 24 hours, newest
-    original post first. Posting times are kept in work/_posted.json.
-  * Articles already on main but not live on Zenn (pushed over the cap) are
-    re-posted by touching the file, so Zenn deploys them again.
+  * scripts/auto.py pushes every translated article to main right away.
+  * Articles on main that are not live on Zenn (skipped over the cap) are
+    re-posted here by touching the file, at most QUOTA per rolling 24 hours,
+    newest original post first. Posting times are kept in work/_posted.json.
+    Articles that go live on their own are not touched.
 
 Usage:
   python scripts/release.py              # post up to the quota
