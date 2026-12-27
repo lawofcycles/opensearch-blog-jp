@@ -56,6 +56,7 @@
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
  "error-log-connection-refused-the-locked-door": "error-log-connection-refused-the-locked-door",
  "error-log-disk-high-watermark-exceeded-the-final-warning": "error-log-disk-high-watermark-exceeded-the-final",
+ "error-log-failed-to-parse-date-field-the-common-mapping-error": "error-log-failed-to-parse-date-field-the-common",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-xcontentparseexception-the-malformed-json": "error-log-xcontentparseexception-the-malformed",
