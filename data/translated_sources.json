@@ -67,6 +67,7 @@
  "gpu-accelerated-vector-search-opensearch-new-frontier": "opensearch-gpu-accelerated-vector-search",
  "happy-fourth-birthday-opensearch": "opensearch-fourth-birthday",
  "hosting-opensearch-mcp-server-with-amazon-bedrock-agentcore": "opensearch-mcp-server-bedrock-agentcore",
+ "how-a-60-speedup-on-lucene-vector-search-came-from-the-cpu-not-the-algorithm": "how-a-60-speedup-on-lucene-vector-search-came",
  "how-does-the-rank-normalization-work-in-hybrid-search": "opensearch-hybrid-search-rank-normalization",
  "how-to-start-contributing-to-opensearch-a-beginners-guide-based-on-my-journey": "opensearch-beginners-contribution-guide",
  "how-to-write-better-blog-posts-with-the-opensearch-writing-assistant": "opensearch-writing-assistant-blog-posts",
