@@ -35,6 +35,7 @@
  "announcing-opensearchcon-europe-2025": "announcing-opensearchcon-europe-2025",
  "asymmetric-distance-computation-for-binary-quantization": "adc-binary-quantization",
  "asymmetric-model-support-optimizing-semantic-search-for-queries-and-documents": "asymmetric-model-support-optimizing-semantic",
+ "aws-kendra-intelligent-ranking": "aws-kendra-intelligent-ranking",
  "batch-processing-semantic-highlighting-in-opensearch-3-3": "opensearch-batch-semantic-highlighting-3-3",
  "benchmarking-multimodal-document-search-in-opensearch-three-approaches-compared": "benchmarking-multimodal-document-search-in",
  "better-observability-deeper-insights-opensearchs-new-piped-processing-language-capabilities": "opensearch-ppl-new-capabilities",
