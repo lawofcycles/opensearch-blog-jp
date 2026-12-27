@@ -90,3 +90,4 @@ FIPS のコア実装は、SAP の委託を受けた **Sternad Software GmbH**、
 - 土台を築き、FIPS モードをいち早く本番環境で運用して知見を報告してくれた **Terry Quigley** さんと **SAS** チームの皆さん。
 - 作業をレビューし、実行時のサポートを構築した **Craig Perkins** さん、**Andriy Redko** さん、**AWS** のメンテナーの皆さん。
 - 取り組みの完了を手伝ってくれた **Nils Bandener** さん。
+

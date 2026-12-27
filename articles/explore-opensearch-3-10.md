@@ -166,3 +166,4 @@ OpenSearch 3.10 には、2026 年 10 月のセキュリティ修正を含む更�
 ## はじめかた
 
 OpenSearch 3.10 は、お好みのディストリビューションで今すぐダウンロードできます。[OpenSearch Playground](https://playground.opensearch.org/app/home#/) で試すこともできます。変更点の全リストは、[リリースノート](https://github.com/opensearch-project/opensearch-build/blob/main/release-notes/opensearch-release-notes-3.10.0.md)、[ドキュメントリリースノート](https://github.com/opensearch-project/documentation-website/blob/main/release-notes/opensearch-documentation-release-notes-3.10.0.md)、更新された[ドキュメント](https://docs.opensearch.org/latest/)を参照してください。これらの機能が皆様のワークフローにどう役立つか、ぜひお聞かせください。フィードバックは[コミュニティフォーラム](https://forum.opensearch.org/)、[GitHub](https://github.com/opensearch-project/)、[Slack](https://opensearch.org/slack/) でお寄せください。Happy searching!
+
