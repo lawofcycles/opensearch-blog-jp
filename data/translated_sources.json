@@ -72,6 +72,7 @@
  "error-log-shardnotavailableexception-no-such-shard": "error-log-shardnotavailableexception-no-such-shard",
  "error-log-sockettimeoutexception-read-timed-out-the-unresponsive-client": "error-log-sockettimeoutexception-read-timed-out",
  "error-log-too_many_buckets_exception-the-aggregation-explosion": "error-log-too_many_buckets_exception-the",
+ "error-log-too_many_clauses-max_clause_count-is-set-to-1024": "error-log-too_many_clauses-max_clause_count-is",
  "error-log-unknown-key-x-for-create-index-unknown-parameter-y": "error-log-unknown-key-x-for-create-index-unknown",
  "error-log-xcontentparseexception-the-malformed-json": "error-log-xcontentparseexception-the-malformed",
  "evaluating-agentic-search-in-opensearch": "evaluating-agentic-search-in-opensearch",
