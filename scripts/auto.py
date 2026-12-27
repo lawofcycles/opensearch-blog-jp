@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Translate and publish every untranslated OpenSearch blog post, headless.
+"""Translate every untranslated OpenSearch blog post, headless.
+
+Publishing is done by scripts/release.py, which posts within Zenn's
+24-hour rate limit. This script calls it before and after translating.
 
 For each post: fetch -> translator -> check -> reviewer -> (fixer -> check)* ->
 publish. Agents run through `kiro-cli chat --no-interactive`. The article's
@@ -103,6 +106,8 @@ def process(url):
     cp = load_checkpoint(slug)
     if cp.get("status") in ("pushed", "committed"):
         return slug, "already published"
+    if cp.get("status") == "ready":
+        return slug, "ready"
     if cp.get("attempts", 0) >= MAX_ATTEMPTS:
         return slug, "skipped (max attempts)"
     cp["attempts"] = cp.get("attempts", 0) + 1
@@ -149,35 +154,14 @@ def process(url):
         cp = load_checkpoint(slug); cp["status"] = "failed"; save_checkpoint(slug, cp)
         return slug, "FAILED (check errors remain)"
 
-    with open(ROOT / "work" / ".publish.lock", "w") as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX)
-        p = run([PY, "scripts/publish.py", "--slug", slug, "--no-push"])
-    cp = load_checkpoint(slug)
-    if cp.get("status") != "committed":
-        raise RuntimeError(f"publish failed: {(p.stdout or '')[-800:]}")
-    return slug, "committed"
+    cp = load_checkpoint(slug); cp["status"] = "ready"; save_checkpoint(slug, cp)
+    return slug, "ready"
 
 
-PUSH_INTERVAL = 20 * 60
-
-
-def push_pending():
-    """Push local commits on main. Batched so Zenn gets few, larger deploys."""
-    with open(ROOT / "work" / ".publish.lock", "w") as lk:
-        fcntl.flock(lk, fcntl.LOCK_EX)
-        ahead = subprocess.run(["git", "rev-list", "--count", "origin/main..main"],
-                               cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        if ahead in ("", "0"):
-            return
-        from lib.git import push
-        push("main")
-        for d in (ROOT / "work").iterdir():
-            if (d / "checkpoint.json").exists():
-                cp = load_checkpoint(d.name)
-                if cp.get("status") == "committed":
-                    cp["status"] = "pushed"
-                    save_checkpoint(d.name, cp)
-        log(f"pushed {ahead} commit(s) to origin/main")
+def release():
+    p = run([PY, "scripts/release.py"])
+    if p.returncode != 0:
+        log(f"release failed: {(p.stdout or '')[-800:]}")
 
 
 DATES = ROOT / "work" / "_dates.json"
@@ -218,6 +202,14 @@ def main():
                    capture_output=True)
     urls = args.urls or untranslated_urls()
     if not args.urls:
+        ready = set()
+        for d in (ROOT / "work").iterdir():
+            if (d / "checkpoint.json").exists():
+                c = load_checkpoint(d.name)
+                if c.get("status") in ("ready", "committed", "pushed") and c.get("url"):
+                    ready.add(blog_key(c["url"]))
+        urls = [u for u in urls if blog_key(u) not in ready]
+    if not args.urls:
         dates = dates_for(urls)
         urls.sort(key=lambda u: dates[u], reverse=True)
     if args.limit:
@@ -228,15 +220,7 @@ def main():
             print(u)
         return
 
-    import threading
-    stop = threading.Event()
-    def pusher():
-        while not stop.wait(PUSH_INTERVAL):
-            try:
-                push_pending()
-            except Exception as e:
-                log(f"push failed: {e}")
-    threading.Thread(target=pusher, daemon=True).start()
+    release()
 
     results = {}
     def safe(u):
@@ -250,10 +234,9 @@ def main():
             slug, status = fut.result()
             results[futs[fut]] = status
             log(f"{slug}: {status}")
-    stop.set()
-    push_pending()
-    ok = sum(1 for s in results.values() if s == "committed")
-    log(f"done: published {ok}/{len(urls)}")
+    ok = sum(1 for s in results.values() if s == "ready")
+    log(f"done: ready {ok}/{len(urls)}")
+    release()
 
 
 if __name__ == "__main__":
