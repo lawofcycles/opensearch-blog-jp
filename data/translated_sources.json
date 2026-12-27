@@ -68,6 +68,7 @@
  "error-log-documentmissingexception-the-update-that-found-nothing": "error-log-documentmissingexception-the-update",
  "error-log-failed-to-obtain-node-lock-node-is-already-locked": "error-log-failed-to-obtain-node-lock-node-is",
  "error-log-failed-to-parse-date-field-the-common-mapping-error": "error-log-failed-to-parse-date-field-the-common",
+ "error-log-failed-to-parse-query-parsing-exception-the-syntax-error": "error-log-failed-to-parse-query-parsing-exception",
  "error-log-fatal-error-request-timeout-the-unresponsive-dashboard": "error-log-fatal-error-request-timeout-the",
  "error-log-fielddata-is-disabled-on-text-fields-by-default": "error-log-fielddata-is-disabled-on-text-fields-by",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
