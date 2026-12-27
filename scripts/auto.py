@@ -217,7 +217,7 @@ def main():
         for d in (ROOT / "work").iterdir():
             if (d / "checkpoint.json").exists():
                 c = load_checkpoint(d.name)
-                if c.get("status") in ("ready", "committed", "pushed") and c.get("url"):
+                if c.get("status") in ("committed", "pushed") and c.get("url"):
                     ready.add(blog_key(c["url"]))
         urls = [u for u in urls if blog_key(u) not in ready]
     if not args.urls:
