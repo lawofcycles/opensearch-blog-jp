@@ -46,6 +46,7 @@
  "explore-opensearch-3-10": "explore-opensearch-3-10",
  "explore-opensearch-3-3": "31d013e20e2cc4",
  "explore-opensearch-3-7": "explore-opensearch-3-7",
+ "explore-opensearch-logs-in-perses-with-the-new-data-source-plugin": "explore-opensearch-logs-in-perses-with-the-new",
  "faiss-byte-vector": "opensearch-faiss-byte-vector-memory",
  "faster-vector-search-in-opensearch-avx-512-optimizations-and-the-intel-svs-engine": "faster-vector-search-in-opensearch-avx-512",
  "finding-a-replacement-for-jsm-in-opensearch-3-0": "opensearch-jsm-replacement-3-0",
