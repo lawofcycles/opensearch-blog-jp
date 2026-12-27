@@ -339,6 +339,7 @@
  "opensearch-bootstrap-checks-failed-the-startup-blocker": "opensearch-bootstrap-checks-failed-the-startup",
  "opensearch-dashboards-community-member-insights": "opensearch-dashboards-community-member-insights",
  "opensearch-flink-connector": "opensearch-flink-connector",
+ "opensearch-general-availability-announcement": "opensearch-general-availability-announcement",
  "opensearch-generative-ai": "opensearch-generative-ai-journey",
  "opensearch-java-runtime": "opensearch-java-runtime",
  "opensearch-kubernetes-operator-3-0-is-now-generally-available": "opensearch-kubernetes-operator-3-0-is-now",
