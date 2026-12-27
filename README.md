@@ -41,6 +41,25 @@ kiro-cli chat --agent orchestrator
 
 翻訳する記事の URL またはセッション動画の URL を伝えるだけで、取得→翻訳→レビュー→修正→公開まで自動で実行します。
 
+### 全自動実行 (未翻訳記事の一括翻訳・毎日の新着チェック)
+
+```bash
+python scripts/auto.py --dry-run          # 未翻訳記事の一覧 (新しい順)
+python scripts/auto.py --jobs 4           # 未翻訳記事を全部翻訳して公開
+python scripts/auto.py --limit 3          # 新しい順に 3 件だけ
+python scripts/auto.py -u <URL> ...       # 指定した記事だけ
+scripts/daily.sh                          # 毎日のジョブ用。ログは work/_daily.log
+```
+
+- 未翻訳の判定: `https://opensearch.org/post-sitemap.xml` の `/blog/` 記事のうち、`data/translated_sources.json` (元記事キー → slug の台帳) にも `articles/*.md` の元 URL 行にも無いもの。キーは URL の最後のパス要素なので、旧 URL (`/blog/technical-post/2023/06/foo/`) と現 URL (`/blog/foo/`) が一致する
+- 台帳は git 履歴の全記事と、別リポジトリから公開された Zenn 記事 (tkykenmt さん分) から作った。`scripts/publish.py` が公開時に追記してコミットする。翻訳しない記事は `data/skip_sources.txt` に URL を 1 行ずつ書く
+- 1 記事の流れ: fetch → translator → (画像の Zenn 対応) → check → reviewer (`review.md` 最終行 `VERDICT: PASS|FIX`) → fixer (最大 2 回) → publish。エージェントは `kiro-cli chat --no-interactive --agent <name> --trust-all-tools` で動く。ログは `work/<slug>/agent-*.log`、全体ログは `work/_auto.log`
+- 公開日: `scripts/fetch.py` が元記事の `datePublished` を checkpoint に保存し、`scripts/publish.py` が front matter の `published_at` をその日付で上書きする (LLM の出力に任せない)
+- 画像: Zenn は PNG / JPEG / GIF / WebP の 3MB までしか受け付けない。3MB を超える静止画は ffmpeg で JPEG に縮め、それでも無理なもの (SVG、大きい GIF) は元 URL を直接参照する
+- 同時実行: `work/.auto.lock` で 1 プロセスだけ動く。公開 (commit / push) は `work/.publish.lock` で直列化する
+- 失敗した記事は checkpoint の `attempts` が 2 になると以後スキップする。やり直すときは `work/<slug>/checkpoint.json` の `attempts` を消す
+- opensearch.org と Zenn の API は短時間に多く叩くと 429 を返す。取得は `lib/sources.http_get` がバックオフして再試行し、公開日は `work/_dates.json` にキャッシュする。Zenn API を並列で叩かない
+
 ### 手動実行
 
 個別のスクリプトを手動で実行することもできます。

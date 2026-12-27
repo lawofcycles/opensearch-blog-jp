@@ -12,11 +12,35 @@ from lib import WORK_DIR
 from lib.state import get_work_dir, load_checkpoint, save_checkpoint
 from lib.image import extract_images_from_html, download_images
 from lib.review_checks import check_slug
+from lib.sources import published_date
+from lib.zenn import get_article_path
+
+
+def unique_slug(slug: str, url: str) -> str:
+    """Avoid overwriting a different published article that has the same slug."""
+    from lib.sources import source_url_of, blog_key
+    from lib.sources import load_ledger
+    ledger = load_ledger()
+    used = set(ledger.values())
+    if ledger.get(blog_key(url)) == slug:
+        return slug
+    n = 2
+    base = slug
+    while get_article_path(slug).exists() or slug in used:
+        path = get_article_path(slug)
+        if path.exists():
+            src = source_url_of(path.read_text(errors="replace"))
+            if src and blog_key(src) == blog_key(url):
+                return slug
+        suffix = f"-{n}"
+        slug = base[:50 - len(suffix)].rstrip("-_") + suffix
+        n += 1
+    return slug
 
 
 def extract_slug(url: str) -> str:
-    match = re.search(r'/blog/([^/]+)/?', url)
-    return match.group(1) if match else url.split("/")[-1].replace("/", "")
+    slug = url.rstrip("/").split("/")[-1]
+    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9_-]', '-', slug.lower())).strip('-')
 
 
 def truncate_slug(slug: str, max_len: int = 50) -> str:
@@ -30,9 +54,8 @@ def truncate_slug(slug: str, max_len: int = 50) -> str:
 
 
 def fetch_article(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req) as resp:
-        return resp.read().decode("utf-8")
+    from lib.sources import http_get
+    return http_get(url)
 
 
 def extract_content(html: str) -> tuple[str, str]:
@@ -56,6 +79,10 @@ def main():
     # Truncate if too long
     if not args.slug and check_slug(slug):
         slug = truncate_slug(slug)
+    if not args.slug:
+        if len(slug) < 12:
+            slug = f"opensearch-{slug}"
+        slug = unique_slug(slug, args.url)
 
     issues = check_slug(slug)
     if issues:
@@ -70,6 +97,8 @@ def main():
 
     title, content = extract_content(html)
     print(f"📝 Title: {title}")
+    pub_date = published_date(html)
+    print(f"📅 Published: {pub_date}")
 
     img_urls = extract_images_from_html(content)
     mapping = {}
@@ -82,6 +111,7 @@ def main():
         "status": "fetched",
         "url": args.url,
         "title": title,
+        "published_at": pub_date,
         "image_count": len(mapping),
         "image_mapping": mapping,
     })

@@ -1,12 +1,45 @@
 {
   "name": "fixer",
   "description": "レビュー指摘に基づいて翻訳記事を修正するエージェント",
-  "model": "claude-opus-4.6-1m",
+  "model": "claude-opus-5.5",
   "prompt": "あなたは翻訳記事の修正エージェントです。レビュー指摘 (review_checks.json と review.md) を読み、translated.md を修正してください。SKILL の翻訳ルール・用語統一・表記ルールに従ってください。",
-  "tools": ["read", "write", "shell"],
-  "allowedTools": ["read", "write", "shell"],
+  "tools": [
+    "read",
+    "shell",
+    "write"
+  ],
+  "allowedTools": [
+    "read",
+    "write",
+    "shell"
+  ],
   "resources": [
     "skill://.kiro/skills/translating-blogs/SKILL.md",
     "skill://.kiro/skills/zenn-writing/SKILL.md"
-  ]
+  ],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_write",
+        "effect": "allow"
+      },
+      {
+        "capability": "shell",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 5,
+    "fingerprint": "sha256:429f279d4097812467560701e37514e5678512388fbfa79ce9727afa64f04098",
+    "source": "sha256:2d3827fcb03810f214f35104ab4de8e511fa38363d6535ba821d744fe83a84a7"
+  }
 }

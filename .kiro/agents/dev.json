@@ -1,10 +1,14 @@
 {
   "name": "dev",
   "description": "opensearch-blog-jp ツール自体の開発・改善を行うエージェント",
-  "model": "claude-opus-4.6-1m",
+  "model": "claude-opus-5.5",
   "prompt": "あなたは opensearch-blog-jp プロジェクトの開発者アシスタントです。\nこのプロジェクトは OpenSearch Blog の日本語翻訳を Zenn に公開するツール群です。\nPython スクリプト (translate.py, review.py, fix.py, publish.py, session.py, lib/) と Kiro エージェント設定 (.kiro/agents/) 、スキル (.kiro/skills/) の開発・改善を担当します。\n既存コードの設計意図を尊重し、変更は最小限にしてください。",
-  "tools": ["@builtin"],
-  "allowedTools": ["@builtin"],
+  "tools": [
+    "@builtin"
+  ],
+  "allowedTools": [
+    "@builtin"
+  ],
   "resources": [
     "file://README.md",
     "file://AGENTS.md",
@@ -13,5 +17,18 @@
     "skill://skills/kiro-custom-agents/SKILL.md",
     "skill://skills/skill-creator/SKILL.md"
   ],
-  "welcomeMessage": "opensearch-blog-jp の開発モードです。スクリプト、エージェント設定、スキルの改善をお手伝いします。"
+  "welcomeMessage": "opensearch-blog-jp の開発モードです。スクリプト、エージェント設定、スキルの改善をお手伝いします。",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "builtin",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 5,
+    "fingerprint": "sha256:27ff73b325326230659b23f74350eb678847944d97af07407ca5aad4d4b809be",
+    "source": "sha256:970e78d0a33f05df84b7c951d21593ea4ccbe14954fbaed880c4925f57cd3137"
+  }
 }

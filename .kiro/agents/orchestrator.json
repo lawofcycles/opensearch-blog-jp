@@ -1,20 +1,44 @@
 {
   "name": "orchestrator",
   "description": "翻訳・セッション記事のワークフロー全体を管理するオーケストレーター",
-  "model": "claude-opus-4.6-1m",
+  "model": "claude-opus-5.5",
   "prompt": "あなたは翻訳・セッション記事のワークフロー全体を管理するオーケストレーターです。SKILL を参照してワークフローを実行してください。",
   "mcpServers": {
     "github": {
       "command": "bash",
-      "args": ["-c", "GITHUB_PERSONAL_ACCESS_TOKEN=$(gh auth token) npx -y @modelcontextprotocol/server-github"]
+      "args": [
+        "-c",
+        "GITHUB_PERSONAL_ACCESS_TOKEN=$(gh auth token) npx -y @modelcontextprotocol/server-github"
+      ]
     }
   },
-  "tools": ["@builtin", "@github", "subagent"],
-  "allowedTools": ["@builtin", "@github", "subagent"],
+  "tools": [
+    "@builtin",
+    "@github",
+    "subagent/fixer",
+    "subagent/reviewer",
+    "subagent/session-writer",
+    "subagent/translator"
+  ],
+  "allowedTools": [
+    "@builtin",
+    "@github",
+    "subagent"
+  ],
   "toolsSettings": {
     "subagent": {
-      "availableAgents": ["translator", "reviewer", "fixer", "session-writer"],
-      "trustedAgents": ["translator", "reviewer", "fixer", "session-writer"]
+      "availableAgents": [
+        "translator",
+        "reviewer",
+        "fixer",
+        "session-writer"
+      ],
+      "trustedAgents": [
+        "translator",
+        "reviewer",
+        "fixer",
+        "session-writer"
+      ]
     }
   },
   "resources": [
@@ -24,5 +48,39 @@
     "skill://.kiro/skills/zenn-writing/SKILL.md",
     "skill://.kiro/skills/writing-sessions/SKILL.md"
   ],
-  "welcomeMessage": "ワークフローオーケストレーターです。翻訳する記事の URL またはセッション動画の URL を教えてください。"
+  "welcomeMessage": "ワークフローオーケストレーターです。翻訳する記事の URL またはセッション動画の URL を教えてください。",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "subagent",
+        "match": [
+          "fixer",
+          "reviewer",
+          "session-writer",
+          "translator"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "builtin",
+        "effect": "allow"
+      },
+      {
+        "capability": "subagent",
+        "effect": "allow"
+      },
+      {
+        "capability": "mcp",
+        "match": [
+          "github/*"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 5,
+    "fingerprint": "sha256:2408d231a1af1531c3739bca53a4c1852ea933ce9b2634dcf6efda3239ce535a",
+    "source": "sha256:a39da31176d45a7498b7867737ff54b03d4942941ac7a15fb67eab19cea7011d"
+  }
 }

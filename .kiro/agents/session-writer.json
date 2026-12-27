@@ -1,17 +1,62 @@
 {
   "name": "session-writer",
   "description": "OpenSearchCon セッション記事作成エージェント",
-  "model": "claude-opus-4.6-1m",
+  "model": "claude-opus-5.5",
   "mcpServers": {
     "github": {
       "command": "bash",
-      "args": ["-c", "GITHUB_PERSONAL_ACCESS_TOKEN=$(gh auth token) npx -y @modelcontextprotocol/server-github"]
+      "args": [
+        "-c",
+        "GITHUB_PERSONAL_ACCESS_TOKEN=$(gh auth token) npx -y @modelcontextprotocol/server-github"
+      ]
     }
   },
-  "tools": ["read", "write", "shell", "@github"],
-  "allowedTools": ["read", "write", "shell", "@github"],
+  "tools": [
+    "@github",
+    "read",
+    "shell",
+    "write"
+  ],
+  "allowedTools": [
+    "read",
+    "write",
+    "shell",
+    "@github"
+  ],
   "resources": [
     "skill://.kiro/skills/writing-sessions/SKILL.md",
     "skill://.kiro/skills/zenn-writing/SKILL.md"
-  ]
+  ],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_write",
+        "effect": "allow"
+      },
+      {
+        "capability": "shell",
+        "effect": "allow"
+      },
+      {
+        "capability": "mcp",
+        "match": [
+          "github/*"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 5,
+    "fingerprint": "sha256:65fcf4fa86ec3a6dccc39ac89708a2f9cb432e5da94a8578b4ab8ee707e3b2d7",
+    "source": "sha256:a50cf6da75a46d30b7bd8b07954f12431b17315f9735f3b1a789c5090d81f38f"
+  }
 }

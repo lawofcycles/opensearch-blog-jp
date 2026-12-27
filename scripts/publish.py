@@ -24,6 +24,8 @@ import shutil
 from lib.state import get_work_dir, load_checkpoint, save_checkpoint, list_work_slugs
 from lib.zenn import get_translated_path, get_article_path, get_images_dir
 from lib.git import checkout_branch, run_git, add_files, commit, push, has_changes
+from lib.sources import record, LEDGER
+import re
 
 DEPLOY_BRANCH = "main"
 
@@ -36,6 +38,21 @@ def resolve_slug(arg_slug):
         print("❌ No work directories found")
         sys.exit(1)
     return slugs[-1]
+
+
+def enforce_front_matter(text: str, published_at) -> str:
+    """Force published / publication_name / published_at to the expected values."""
+    m = re.match(r'^---\n(.*?)\n---\n', text, re.DOTALL)
+    if not m:
+        raise SystemExit("❌ front matter not found")
+    fm = m.group(1)
+    fm = re.sub(r'^published_at:.*\n?', '', fm, flags=re.M)
+    fm = re.sub(r'^published:.*$', 'published: true', fm, flags=re.M)
+    if not re.search(r'^publication_name:', fm, re.M):
+        fm += '\npublication_name: "opensearch"'
+    if published_at:
+        fm = fm.rstrip("\n") + f"\npublished_at: {published_at}"
+    return f"---\n{fm.rstrip()}\n---\n" + text[m.end():]
 
 
 def publish(slug, no_push):
@@ -55,6 +72,8 @@ def publish(slug, no_push):
 
     # Copy article
     article_path.parent.mkdir(parents=True, exist_ok=True)
+    text = enforce_front_matter(translated.read_text(), checkpoint.get("published_at"))
+    translated.write_text(text)
     shutil.copy(translated, article_path)
     print(f"✓ {article_path}")
 
@@ -65,6 +84,9 @@ def publish(slug, no_push):
             shutil.copy(img, images_dst / img.name)
         print(f"✓ {len(list(images_src.iterdir()))} images → {images_dst}")
 
+    if checkpoint.get("url"):
+        record(checkpoint["url"], slug)
+        add_files(str(LEDGER))
     add_files(str(article_path))
     if images_dst.exists():
         add_files(str(images_dst))
