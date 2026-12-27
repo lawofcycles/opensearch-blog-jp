@@ -103,7 +103,7 @@ def publish(slug, no_push):
         print(f"✓ Pushed to origin/{DEPLOY_BRANCH} (Zenn will deploy shortly)")
         print(f"→ Verify: https://zenn.dev/opensearch/articles/{slug}")
 
-    checkpoint["status"] = "pushed"
+    checkpoint["status"] = "committed" if no_push else "pushed"
     checkpoint["article_path"] = str(article_path)
     save_checkpoint(slug, checkpoint)
 

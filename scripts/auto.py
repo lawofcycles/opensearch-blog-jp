@@ -101,8 +101,8 @@ def fetch(url) -> str:
 def process(url):
     slug = fetch(url)
     cp = load_checkpoint(slug)
-    if cp.get("status") == "pushed":
-        return slug, "already pushed"
+    if cp.get("status") in ("pushed", "committed"):
+        return slug, "already published"
     if cp.get("attempts", 0) >= MAX_ATTEMPTS:
         return slug, "skipped (max attempts)"
     cp["attempts"] = cp.get("attempts", 0) + 1
@@ -151,10 +151,33 @@ def process(url):
 
     with open(ROOT / "work" / ".publish.lock", "w") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
-        p = run([PY, "scripts/publish.py", "--slug", slug])
-    if load_checkpoint(slug).get("status") != "pushed":
+        p = run([PY, "scripts/publish.py", "--slug", slug, "--no-push"])
+    cp = load_checkpoint(slug)
+    if cp.get("status") != "committed":
         raise RuntimeError(f"publish failed: {(p.stdout or '')[-800:]}")
-    return slug, "published"
+    return slug, "committed"
+
+
+PUSH_INTERVAL = 20 * 60
+
+
+def push_pending():
+    """Push local commits on main. Batched so Zenn gets few, larger deploys."""
+    with open(ROOT / "work" / ".publish.lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        ahead = subprocess.run(["git", "rev-list", "--count", "origin/main..main"],
+                               cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        if ahead in ("", "0"):
+            return
+        from lib.git import push
+        push("main")
+        for d in (ROOT / "work").iterdir():
+            if (d / "checkpoint.json").exists():
+                cp = load_checkpoint(d.name)
+                if cp.get("status") == "committed":
+                    cp["status"] = "pushed"
+                    save_checkpoint(d.name, cp)
+        log(f"pushed {ahead} commit(s) to origin/main")
 
 
 DATES = ROOT / "work" / "_dates.json"
@@ -205,6 +228,16 @@ def main():
             print(u)
         return
 
+    import threading
+    stop = threading.Event()
+    def pusher():
+        while not stop.wait(PUSH_INTERVAL):
+            try:
+                push_pending()
+            except Exception as e:
+                log(f"push failed: {e}")
+    threading.Thread(target=pusher, daemon=True).start()
+
     results = {}
     def safe(u):
         try:
@@ -217,7 +250,9 @@ def main():
             slug, status = fut.result()
             results[futs[fut]] = status
             log(f"{slug}: {status}")
-    ok = sum(1 for s in results.values() if s == "published")
+    stop.set()
+    push_pending()
+    ok = sum(1 for s in results.values() if s == "committed")
     log(f"done: published {ok}/{len(urls)}")
 
 
