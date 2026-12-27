@@ -1,6 +1,7 @@
 {
  "a-practical-guide-to-selecting-hnsw-hyperparameters": "opensearch-hnsw-hyperparameters-guide",
  "a-time-machine-for-your-data-opensearch-searchable-snapshots": "opensearch-searchable-snapshots-time-machine",
+ "a-visual-guide-to-troubleshooting-search-performance-using-query-insights-dashboards": "a-visual-guide-to-troubleshooting-search",
  "accelerating-fp16-vector-search-performance-using-bulk-simd-in-opensearch-3-5": "accelerating-fp16-vector-search-performance-using",
  "adaptive-refresh-for-resilient-segment-replication": "adaptive-refresh-segment-replication",
  "advanced-usage-of-the-semantic-field-in-opensearch": "opensearch-advanced-semantic-field-usage",
