@@ -237,6 +237,7 @@
  "less-heap-more-speed-neural-sparse-search-goes-native-in-opensearch-3-9": "less-heap-more-speed-neural-sparse-search-goes",
  "long-running-operation-and-component-template": "opensearch-long-running-operation-component-template",
  "lower-your-cost-on-opensearch-using-binary-vectors": "opensearch-binary-vectors-cost-reduction",
+ "ltr-with-opensearch-and-metarank": "ltr-with-opensearch-and-metarank",
  "lucene-hnsw-performance-a-deep-dive-into-the-os-page-cache": "lucene-hnsw-performance-a-deep-dive-into-the-os",
  "lucene-on-faiss-powering-opensearchs-high-performance-memory-efficient-vector-search": "opensearch-lucene-on-faiss-vector-search",
  "making-ingestion-smarter-system-ingest-pipelines-in-opensearch": "making-ingestion-smarter-system-ingest-pipelines",
