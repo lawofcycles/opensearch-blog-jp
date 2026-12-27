@@ -114,6 +114,7 @@
  "optimize-storage-and-performance-using-matchonlytext-field": "opensearch-matchonlytext-storage-performance",
  "optimizing-inference-processors-for-cost-efficiency-and-performance": "2ec58d160fc0e5",
  "optimizing-opensearch-with-fp16-quantization": "opensearch-fp16-quantization-optimization",
+ "optimizing-remote-model-throughput-in-opensearch": "optimizing-remote-model-throughput-in-opensearch",
  "performance-improvment-hybrid-query-215": "opensearch-hybrid-query-performance-215",
  "performance-optimizations-for-the-opensearch-security-layer": "opensearch-security-layer-perf-opt",
  "personalizing-your-contact-center-agent-using-opensearch-agentic-memory": "personalizing-your-contact-center-agent-using",
