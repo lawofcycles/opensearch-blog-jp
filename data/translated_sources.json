@@ -54,6 +54,7 @@
  "end-to-end-acknowledgements-in-data-prepper": "opensearch-data-prepper-e2e-ack",
  "enhanced-log-analysis-with-opensearch-ppl-introducing-lookup-join-and-subsearch": "79f8b40e78bd32",
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
+ "error-log-cluster-state-update-task-timed-out": "error-log-cluster-state-update-task-timed-out",
  "error-log-connection-refused-the-locked-door": "error-log-connection-refused-the-locked-door",
  "error-log-disk-high-watermark-exceeded-the-final-warning": "error-log-disk-high-watermark-exceeded-the-final",
  "error-log-failed-to-parse-date-field-the-common-mapping-error": "error-log-failed-to-parse-date-field-the-common",
