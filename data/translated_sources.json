@@ -92,6 +92,7 @@
  "making-search-smarter-with-system-generated-search-pipelines": "opensearch-system-generated-search-pipelines",
  "measuring-and-improving-search-quality-metrics": "opensearch-measuring-search-quality-metrics",
  "meet-oscar-the-ai-chat-assistant-that-makes-opensearch-releases-easier-for-everyone": "opensearch-oscar-ai-chat-assistant-releases",
+ "mitigating-cve-2026-114938-in-self-managed-opensearch-deployments": "mitigating-cve-2026-114938-in-self-managed",
  "navigating-pagination-in-hybrid-queries-with-the-pagination_depth-parameter": "ad5fcd74b0371b",
  "online-index-migration-and-shard-scaling-in-opensearch-with-the-aosc-plugin": "online-index-migration-and-shard-scaling-in",
  "open-search-project-lf-anniversary": "opensearch-lf-anniversary-one-year",
