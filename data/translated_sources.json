@@ -188,6 +188,7 @@
  "introducing-a-neural-sparse-two-phase-algorithm": "opensearch-neural-sparse-two-phase",
  "introducing-agentic-search-in-opensearch-transforming-data-interaction-through-natural-language": "introducing-agentic-search",
  "introducing-common-filter-support-for-hybrid-search-queries": "introducing-common-filter-support-for-hybrid",
+ "introducing-extensions-for-opensearch": "introducing-extensions-for-opensearch",
  "introducing-live-traffic-capture-and-replay-for-migrations-and-upgrades": "introducing-live-traffic-capture-and-replay-for",
  "introducing-llm-as-a-judge-scaling-search-relevance-evaluation-with-ai": "introducing-llm-as-a-judge-scaling-search",
  "introducing-mcp-in-opensearch": "37f063bd458c1b",
