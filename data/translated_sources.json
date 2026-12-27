@@ -56,6 +56,7 @@
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
  "error-blog-concurrentsnapshotexecutionexception-the-snapshot-collision": "error-blog-concurrentsnapshotexecutionexception",
  "error-log-all-shards-failed-the-misleading-error": "error-log-all-shards-failed-the-misleading-error",
+ "error-log-bulkindexerror-the-batch-failure": "error-log-bulkindexerror-the-batch-failure",
  "error-log-cluster-state-update-task-timed-out": "error-log-cluster-state-update-task-timed-out",
  "error-log-connection-refused-the-locked-door": "error-log-connection-refused-the-locked-door",
  "error-log-connecttimeoutexception-the-connection-that-never-was": "error-log-connecttimeoutexception-the-connection",
