@@ -154,6 +154,7 @@
  "hybrid-search-as-a-building-block-enable-fusion-mode-in-opensearch-3-10": "hybrid-search-as-a-building-block-enable-fusion",
  "hybrid-search-optimization": "opensearch-hybrid-search-optimization",
  "improve-opensearch-cluster-performance-by-separating-search-and-indexing-workloads": "14d9cb3e865685",
+ "improving-dashboards-usability-with-vega": "improving-dashboards-usability-with-vega",
  "improving-document-retrieval-with-sparse-semantic-encoders": "d7f1831a47b54e",
  "improving-vector-search-diversity-through-native-mmr": "native-mmr-vector-search",
  "inside-open-source-maintainership-realities-myths-and-community-growth": "inside-open-source-maintainership-realities-myths",
