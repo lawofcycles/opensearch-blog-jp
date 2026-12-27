@@ -292,6 +292,7 @@
  "opensearchs-hidden-powers-experimental-features": "opensearchs-hidden-powers-experimental-features",
  "opentelemetry-metrics-visualization": "opentelemetry-metrics-visualization",
  "opentelemetry-powered-apm-service-maps-and-production-ready-prometheus-support": "opentelemetry-powered-apm-service-maps-and",
+ "optimize-opensearch-index-shard-size": "optimize-opensearch-index-shard-size",
  "optimize-refresh-interval": "optimize-refresh-interval",
  "optimize-storage-and-performance-using-matchonlytext-field": "opensearch-matchonlytext-storage-performance",
  "optimizing-e-commerce-applications-through-opensearch": "optimizing-e-commerce-applications-through",
