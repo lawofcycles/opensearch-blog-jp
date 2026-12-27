@@ -70,6 +70,7 @@
  "bringing-stability-and-resilience-to-the-opensearch-kubernetes-operator": "bringing-stability-and-resilience-to-the-opensearch-kubernetes-operator",
  "building-a-multimodal-search-engine-in-opensearch": "building-a-multimodal-search-engine-in-opensearch",
  "building-effective-hybrid-search-in-opensearch-techniques-and-best-practices": "opensearch-hybrid-search-techniques-best-practices",
+ "building-k-nearest-neighbor-k-nn-similarity-search-engine-with-elasticsearch": "building-k-nearest-neighbor-k-nn-similarity",
  "building-open-source-observability-together-the-opensearch-observability-tag-turns-one": "building-open-source-observability-together-the",
  "building-opensearch-1-1-distributions": "building-opensearch-1-1-distributions",
  "building-powerful-rag-pipelines-with-docling-and-opensearch": "opensearch-docling-rag-pipeline",
