@@ -282,6 +282,7 @@
  "reducing-hybrid-query-latency-in-opensearch-3-1-with-efficient-score-collection": "reducing-hybrid-query-latency-in-opensearch-3-1",
  "reimagining-log-analytics-for-the-modern-enterprise": "reimagining-log-analytics-for-the-modern",
  "remote-backed-storage": "opensearch-remote-backed-storage",
+ "replacing-default-admin-credentials": "replacing-default-admin-credentials",
  "retrieve-vectors-5x-faster-with-docvalue_fields-in-opensearch": "retrieve-vectors-5x-faster-with-docvalue_fields",
  "revolutionizing-enterprise-search-opensearch-vector-engine-unleashed": "revolutionizing-enterprise-search-opensearch",
  "revolutionizing-opensearch-clients-and-documentation-with-a-unified-api-specification": "revolutionizing-opensearch-clients-and",
