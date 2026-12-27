@@ -59,6 +59,7 @@
  "configurable-automation-for-opensearch-ml-use-cases": "configurable-automation-for-opensearch-ml-use",
  "connect-opensearch-to-private-ml-endpoints": "connect-opensearch-to-private-ml-endpoints",
  "creating-a-new-database-integration-with-data-prepper": "creating-a-new-database-integration-with-data",
+ "customer-expectations-of-an-intelligent-dashboard-assistant": "customer-expectations-of-an-intelligent-dashboard",
  "customer-experience-outcomes": "customer-experience-outcomes",
  "data-prepper-2-13-brings-native-opensearch-data-streams-and-prometheus-integration": "opensearch-data-prepper-2-13-release",
  "data-prepper-2-15-brings-apache-iceberg-ingestion-and-prometheus-metrics-support": "data-prepper-2-15-brings-apache-iceberg-ingestion",
