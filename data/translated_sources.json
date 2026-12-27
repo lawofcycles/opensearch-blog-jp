@@ -161,6 +161,7 @@
  "how-a-60-speedup-on-lucene-vector-search-came-from-the-cpu-not-the-algorithm": "how-a-60-speedup-on-lucene-vector-search-came",
  "how-a-single-space-broke-opensearch-backups-and-how-aiven-fixed-it": "how-a-single-space-broke-opensearch-backups-and",
  "how-does-the-rank-normalization-work-in-hybrid-search": "opensearch-hybrid-search-rank-normalization",
+ "how-to-create-custom-threat-detection-rules": "how-to-create-custom-threat-detection-rules",
  "how-to-start-contributing-to-opensearch-a-beginners-guide-based-on-my-journey": "opensearch-beginners-contribution-guide",
  "how-to-write-better-blog-posts-with-the-opensearch-writing-assistant": "opensearch-writing-assistant-blog-posts",
  "hybrid-search-as-a-building-block-enable-fusion-mode-in-opensearch-3-10": "hybrid-search-as-a-building-block-enable-fusion",
