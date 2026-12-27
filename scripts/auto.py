@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Translate every untranslated OpenSearch blog post, headless.
 
-Every translated article is pushed to main at once. Zenn skips articles over
-its 24-hour posting limit; scripts/release.py re-posts those a few per day.
+Every translated article is committed to main locally. At the end of the run
+scripts/release.py pushes all of them in one push. Articles Zenn skips over its
+24-hour posting limit are redeployed by hand from Zenn; never re-push them.
 
 For each post: fetch -> translator -> check -> reviewer -> (fixer -> check)* ->
 publish. Agents run through `kiro-cli chat --no-interactive`. The article's
@@ -159,14 +160,14 @@ def process(url):
 
 
 def push_article(slug):
-    """Commit and push to main. Zenn may skip it over its 24h limit;
-    scripts/release.py re-posts skipped articles a few per day."""
+    """Commit to main locally. scripts/release.py pushes all pending commits
+    together once at the end of this run."""
     with open(ROOT / "work" / ".publish.lock", "w") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
-        p = run([PY, "scripts/publish.py", "--slug", slug])
-    if load_checkpoint(slug).get("status") != "pushed":
+        p = run([PY, "scripts/publish.py", "--slug", slug, "--no-push"])
+    if load_checkpoint(slug).get("status") != "committed":
         raise RuntimeError(f"publish failed: {(p.stdout or '')[-800:]}")
-    return "pushed"
+    return "committed"
 
 
 def release():
@@ -231,8 +232,6 @@ def main():
             print(u)
         return
 
-    release()
-
     results = {}
     def safe(u):
         try:
@@ -245,8 +244,8 @@ def main():
             slug, status = fut.result()
             results[futs[fut]] = status
             log(f"{slug}: {status}")
-    ok = sum(1 for s in results.values() if s == "pushed")
-    log(f"done: pushed {ok}/{len(urls)}")
+    ok = sum(1 for s in results.values() if s == "committed")
+    log(f"done: committed {ok}/{len(urls)}")
     release()
 
 

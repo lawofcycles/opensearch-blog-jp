@@ -45,8 +45,8 @@ kiro-cli chat --agent orchestrator
 
 ```bash
 python scripts/auto.py --dry-run          # 未翻訳記事の一覧 (新しい順)
-python scripts/auto.py --jobs 3           # 未翻訳記事を全部翻訳して main に push
-python scripts/release.py [--dry-run]     # Zenn に出ていない記事を上限内で再投稿
+python scripts/auto.py --jobs 3           # 未翻訳記事を全部翻訳。最後にまとめて push
+python scripts/release.py                 # main の未 push の commit をまとめて push
 python scripts/auto.py --limit 3          # 新しい順に 3 件だけ
 python scripts/auto.py -u <URL> ...       # 指定した記事だけ
 scripts/daily.sh                          # 毎日のジョブ用。ログは work/_daily.log
@@ -58,8 +58,8 @@ scripts/daily.sh                          # 毎日のジョブ用。ログは wo
 - 公開日: `scripts/fetch.py` が元記事の `datePublished` を checkpoint に保存し、`scripts/publish.py` が front matter の `published_at` をその日付で上書きする (LLM の出力に任せない)
 - 画像: Zenn は PNG / JPEG / GIF / WebP の 3MB までしか受け付けない。3MB を超える静止画は ffmpeg で JPEG に縮め、それでも無理なもの (SVG、大きい GIF) は元 URL を直接参照する
 - 公開の上限: Zenn は直近 24 時間の投稿数に上限がある ([FAQ](https://zenn.dev/faq/rate-limit))。上限を超えて push した記事は Zenn のデプロイで飛ばされ、ファイルが再び変わるまで 404 のままになる。2026-12-27 には 1 時間で約 50 件 push し、公開されたのは 15 件だった
-- `scripts/auto.py` は翻訳した記事をすべてすぐ main に push する。何日かに分けて Zenn に出す
-- 上限で止まった記事 (main にあるが Zenn で 404) は、`scripts/release.py` が 2 時間ごとに末尾の改行を変えて再投稿する。直近 24 時間で `RELEASE_QUOTA` (既定 10) 件まで、元記事の新しい順。投稿時刻は `work/_posted.json` に残す。対象は 2026-12-27 01:50 UTC 以降に main に追加した記事だけ
+- `scripts/auto.py` は翻訳した記事を 1 件ずつ main に commit だけして、実行の最後に `scripts/release.py` で 1 回にまとめて push する
+- 上限で止まった記事 (main にあるが Zenn で 404) は、Zenn のダッシュボードの再デプロイ機能で人が出す。スクリプトから再 push やファイルの書き換えで出し直さない
 - 同時実行: `work/.auto.lock` で 1 プロセスだけ動く。公開 (commit / push) は `work/.publish.lock` で直列化する
 - 失敗した記事は checkpoint の `attempts` が 2 になると以後スキップする。やり直すときは `work/<slug>/checkpoint.json` の `attempts` を消す
 - opensearch.org と Zenn の API は短時間に多く叩くと 429 を返す。取得は `lib/sources.http_get` がバックオフして再試行し、公開日は `work/_dates.json` にキャッシュする。Zenn API を並列で叩かない
