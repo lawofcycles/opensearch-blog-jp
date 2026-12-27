@@ -86,6 +86,7 @@
  "error-log-shardnotavailableexception-no-such-shard": "error-log-shardnotavailableexception-no-such-shard",
  "error-log-snapshotfailedexception-the-backup-that-broke": "error-log-snapshotfailedexception-the-backup-that",
  "error-log-sockettimeoutexception-read-timed-out-the-unresponsive-client": "error-log-sockettimeoutexception-read-timed-out",
+ "error-log-timed_out-true-the-slow-query": "error-log-timed_out-true-the-slow-query",
  "error-log-too_many_buckets_exception-the-aggregation-explosion": "error-log-too_many_buckets_exception-the",
  "error-log-too_many_clauses-max_clause_count-is-set-to-1024": "error-log-too_many_clauses-max_clause_count-is",
  "error-log-unassigned-shards-why-your-cluster-is-showing-yellow-or-red": "error-log-unassigned-shards-why-your-cluster-is",
