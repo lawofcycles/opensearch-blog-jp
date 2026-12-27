@@ -63,6 +63,7 @@
  "improve-opensearch-cluster-performance-by-separating-search-and-indexing-workloads": "14d9cb3e865685",
  "improving-document-retrieval-with-sparse-semantic-encoders": "d7f1831a47b54e",
  "improving-vector-search-diversity-through-native-mmr": "native-mmr-vector-search",
+ "inside-open-source-maintainership-realities-myths-and-community-growth": "inside-open-source-maintainership-realities-myths",
  "intelligent-troubleshooting-using-opensearch-3-0s-plan-execute-reflect-agent": "92f75324721959",
  "internal-functioning-of-sorting-in-hybrid-query": "opensearch-hybrid-query-sorting-internal",
  "introduce-bitmap-filtering-feature": "opensearch-bitmap-filtering-feature",
