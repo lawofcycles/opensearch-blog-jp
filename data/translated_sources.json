@@ -69,6 +69,7 @@
  "error-log-no-search-context-found-searchcontextmissingexception": "error-log-no-search-context-found",
  "error-log-node-is-closing-the-shutdown-race-condition": "error-log-node-is-closing-the-shutdown-race",
  "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
+ "error-log-outofmemoryerror-java-heap-space-the-node-crash": "error-log-outofmemoryerror-java-heap-space-the",
  "error-log-primary-shard-is-not-active-the-indexing-block": "error-log-primary-shard-is-not-active-the",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-scriptexception-the-painless-script-error": "error-log-scriptexception-the-painless-script",
