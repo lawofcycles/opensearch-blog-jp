@@ -57,6 +57,7 @@
  "error-log-cluster-state-update-task-timed-out": "error-log-cluster-state-update-task-timed-out",
  "error-log-connection-refused-the-locked-door": "error-log-connection-refused-the-locked-door",
  "error-log-disk-high-watermark-exceeded-the-final-warning": "error-log-disk-high-watermark-exceeded-the-final",
+ "error-log-documentmissingexception-the-update-that-found-nothing": "error-log-documentmissingexception-the-update",
  "error-log-failed-to-parse-date-field-the-common-mapping-error": "error-log-failed-to-parse-date-field-the-common",
  "error-log-fielddata-is-disabled-on-text-fields-by-default": "error-log-fielddata-is-disabled-on-text-fields-by",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
