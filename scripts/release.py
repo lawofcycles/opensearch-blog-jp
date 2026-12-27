@@ -38,7 +38,12 @@ def main():
     with open(ROOT / "work" / ".publish.lock", "w") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
         checkout_branch("main")
-        run_git("pull", "--rebase", "origin", "main")
+        # Uncommitted local edits (e.g. skill docs) must not block the push,
+        # so fetch and check fast-forward instead of pulling.
+        run_git("fetch", "origin", "main")
+        behind = run_git("rev-list", "--count", "main..origin/main")
+        if behind != "0":
+            run_git("rebase", "--autostash", "origin/main")
         ahead = run_git("rev-list", "--count", "origin/main..main")
         if ahead == "0":
             log("nothing to push")
