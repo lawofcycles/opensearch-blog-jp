@@ -70,6 +70,7 @@
  "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-shardnotavailableexception-no-such-shard": "error-log-shardnotavailableexception-no-such-shard",
+ "error-log-snapshotfailedexception-the-backup-that-broke": "error-log-snapshotfailedexception-the-backup-that",
  "error-log-sockettimeoutexception-read-timed-out-the-unresponsive-client": "error-log-sockettimeoutexception-read-timed-out",
  "error-log-too_many_buckets_exception-the-aggregation-explosion": "error-log-too_many_buckets_exception-the",
  "error-log-too_many_clauses-max_clause_count-is-set-to-1024": "error-log-too_many_clauses-max_clause_count-is",
