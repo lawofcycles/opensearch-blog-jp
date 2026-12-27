@@ -98,6 +98,7 @@
  "lucene-hnsw-performance-a-deep-dive-into-the-os-page-cache": "lucene-hnsw-performance-a-deep-dive-into-the-os",
  "lucene-on-faiss-powering-opensearchs-high-performance-memory-efficient-vector-search": "opensearch-lucene-on-faiss-vector-search",
  "making-search-smarter-with-system-generated-search-pipelines": "opensearch-system-generated-search-pipelines",
+ "managing-resource-access-from-a-plugin-page-in-opensearch-dashboards": "managing-resource-access-from-a-plugin-page-in",
  "measuring-and-improving-search-quality-metrics": "opensearch-measuring-search-quality-metrics",
  "meet-oscar-the-ai-chat-assistant-that-makes-opensearch-releases-easier-for-everyone": "opensearch-oscar-ai-chat-assistant-releases",
  "mitigating-cve-2026-114938-in-self-managed-opensearch-deployments": "mitigating-cve-2026-114938-in-self-managed",
