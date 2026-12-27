@@ -79,6 +79,7 @@
  "end-to-end-acknowledgements-in-data-prepper": "opensearch-data-prepper-e2e-ack",
  "enhanced-log-analysis-with-opensearch-ppl-introducing-lookup-join-and-subsearch": "79f8b40e78bd32",
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
+ "enhancement-multiple-data-source-import-saved-object": "enhancement-multiple-data-source-import-saved",
  "error-blog-concurrentsnapshotexecutionexception-the-snapshot-collision": "error-blog-concurrentsnapshotexecutionexception",
  "error-log-all-shards-failed-the-misleading-error": "error-log-all-shards-failed-the-misleading-error",
  "error-log-authentication-failed-for-a-specific-user-the-login-failure": "error-log-authentication-failed-for-a-specific",
