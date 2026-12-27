@@ -68,6 +68,7 @@
  "error-log-max-virtual-memory-areas-vm-max_map_count-is-too-low": "error-log-max-virtual-memory-areas-vm-max_map",
  "error-log-no-search-context-found-searchcontextmissingexception": "error-log-no-search-context-found",
  "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
+ "error-log-primary-shard-is-not-active-the-indexing-block": "error-log-primary-shard-is-not-active-the",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-shardnotavailableexception-no-such-shard": "error-log-shardnotavailableexception-no-such-shard",
  "error-log-snapshotfailedexception-the-backup-that-broke": "error-log-snapshotfailedexception-the-backup-that",
