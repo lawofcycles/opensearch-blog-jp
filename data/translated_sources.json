@@ -4,6 +4,7 @@
  "a-time-machine-for-your-data-opensearch-searchable-snapshots": "opensearch-searchable-snapshots-time-machine",
  "a-visual-guide-to-troubleshooting-search-performance-using-query-insights-dashboards": "a-visual-guide-to-troubleshooting-search",
  "accelerating-fp16-vector-search-performance-using-bulk-simd-in-opensearch-3-5": "accelerating-fp16-vector-search-performance-using",
+ "ad-rule-cx-success": "ad-rule-cx-success",
  "adaptive-refresh-for-resilient-segment-replication": "adaptive-refresh-segment-replication",
  "advanced-usage-of-the-semantic-field-in-opensearch": "opensearch-advanced-semantic-field-usage",
  "advancing-opensearch-with-grpc-and-protocol-buffers": "advancing-opensearch-with-grpc-and-protocol",
