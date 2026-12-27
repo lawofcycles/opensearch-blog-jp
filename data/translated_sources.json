@@ -76,6 +76,7 @@
  "error-log-illegal-argument-exception-text-fields-are-not-optimised": "error-log-illegal-argument-exception-text-fields",
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
  "error-log-invalidindexnameexception-the-illegal-name": "error-log-invalidindexnameexception-the-illegal",
+ "error-log-mapper_parsing_exception-the-wrong-data-type-error": "error-log-mapper_parsing_exception-the-wrong-data",
  "error-log-max-file-descriptors-x-is-too-low": "error-log-max-file-descriptors-x-is-too-low",
  "error-log-max-virtual-memory-areas-vm-max_map_count-is-too-low": "error-log-max-virtual-memory-areas-vm-max_map",
  "error-log-memory-locking-requested-but-memory-is-not-locked": "error-log-memory-locking-requested-but-memory-is",
