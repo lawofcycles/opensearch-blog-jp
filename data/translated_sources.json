@@ -33,6 +33,7 @@
  "cold-start-search": "opensearch-cold-start-search-problem",
  "concurrent-search-follow-up": "opensearch-concurrent-segment-search-followup",
  "concurrent_segment_search": "opensearch-concurrent-segment-search-intro",
+ "connect-opensearch-to-private-ml-endpoints": "connect-opensearch-to-private-ml-endpoints",
  "data-prepper-2-13-brings-native-opensearch-data-streams-and-prometheus-integration": "opensearch-data-prepper-2-13-release",
  "data-prepper-2-15-brings-apache-iceberg-ingestion-and-prometheus-metrics-support": "data-prepper-2-15-brings-apache-iceberg-ingestion",
  "data-prepper-2-17-brings-splunk-hec-compatibility-and-jdbc-source-coordination": "data-prepper-2-17-brings-splunk-hec-compatibility",
