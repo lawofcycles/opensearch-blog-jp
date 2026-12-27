@@ -44,6 +44,7 @@
  "asymmetric-distance-computation-for-binary-quantization": "adc-binary-quantization",
  "asymmetric-model-support-optimizing-semantic-search-for-queries-and-documents": "asymmetric-model-support-optimizing-semantic",
  "auto-backport-in-opensearch": "auto-backport-in-opensearch",
+ "automated-testing-for-opensearch-releases": "automated-testing-for-opensearch-releases",
  "aws-kendra-intelligent-ranking": "aws-kendra-intelligent-ranking",
  "aws-knn-algorithms-workload-optimizations": "aws-knn-algorithms-workload-optimizations",
  "aws-sigv4-support-for-clients": "aws-sigv4-support-for-clients",
