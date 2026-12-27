@@ -55,6 +55,7 @@
  "case-study-sap-unifies-observability-at-scale-with-opensearch-and-opentelemetry": "case-study-sap-unifies-observability-at-scale",
  "cern-joins-the-opensearch-software-foundation": "cern-joins-the-opensearch-software-foundation",
  "climbing-the-ladder-understanding-opensearchs-contribution-ladder-policy": "climbing-the-ladder-understanding-opensearchs",
+ "cluster-metrics-monitors-blog": "cluster-metrics-monitors-blog",
  "code-that-ships-the-opensearch-agent-skills-hackathon": "code-that-ships-the-opensearch-agent-skills",
  "cold-start-search": "opensearch-cold-start-search-problem",
  "concurrent-search-follow-up": "opensearch-concurrent-segment-search-followup",
