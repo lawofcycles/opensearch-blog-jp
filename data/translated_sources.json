@@ -52,6 +52,7 @@
  "faiss-byte-vector": "opensearch-faiss-byte-vector-memory",
  "faster-vector-search-in-opensearch-avx-512-optimizations-and-the-intel-svs-engine": "faster-vector-search-in-opensearch-avx-512",
  "finding-a-replacement-for-jsm-in-opensearch-3-0": "opensearch-jsm-replacement-3-0",
+ "fips-140-3-support-in-opensearch": "fips-140-3-support-in-opensearch",
  "flat-object": "opensearch-flat-object-field-type",
  "from-chat-assistant-to-intelligent-release-orchestrator-the-next-chapter-of-oscar": "from-chat-assistant-to-intelligent-release",
  "get-started-with-opensearch-2-18": "opensearch-2-18-new-features-overview",
