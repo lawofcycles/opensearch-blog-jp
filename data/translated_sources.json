@@ -177,6 +177,7 @@
  "faster-vector-search-in-opensearch-avx-512-optimizations-and-the-intel-svs-engine": "faster-vector-search-in-opensearch-avx-512",
  "fill-dont-write-llm-query-generation-with-opensearch-search-templates": "fill-dont-write-llm-query-generation-with",
  "finding-a-replacement-for-jsm-in-opensearch-3-0": "opensearch-jsm-replacement-3-0",
+ "fine-dining-for-indices": "fine-dining-for-indices",
  "fips-140-3-support-in-opensearch": "fips-140-3-support-in-opensearch",
  "flat-object": "opensearch-flat-object-field-type",
  "fluentbit20-and-opensearch": "fluentbit20-and-opensearch",
