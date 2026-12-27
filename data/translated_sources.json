@@ -335,6 +335,7 @@
  "scaling-vector-generation-batch-ml-inference-with-opensearch-ingestion-and-ml-commons": "opensearch-scaling-vector-batch-ml-inference",
  "search-images-and-video-by-description-using-amazon-nova-multimodal-embeddings-in-opensearch": "search-images-and-video-by-description-using",
  "search-modernization-with-opensearch-from-vector-search-to-agentic-ai": "search-modernization-with-opensearch-from-vector",
+ "searchable-snapshots": "searchable-snapshots",
  "segment-replication": "opensearch-segment-replication",
  "semantic-options-benchmarks": "semantic-options-benchmarks",
  "session-spotlight-opensearchcon-keynote": "session-spotlight-opensearchcon-keynote",
