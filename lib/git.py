@@ -27,7 +27,9 @@ def commit(message: str):
 def push(branch: str = None):
     # Bypass Code Defender's pre-push hook (external public repo warning).
     # This is a personal OSS publishing repo approved for external hosting.
-    base = ["-c", "core.hooksPath=/dev/null", "push"]
+    # http.postBuffer: pushes over 1MB (default buffer) are sent chunked and
+    # GitHub answers the receive-pack POST with 401 without retrying auth.
+    base = ["-c", "core.hooksPath=/dev/null", "-c", "http.postBuffer=524288000", "push"]
     if branch:
         run_git(*base, "-u", "origin", branch)
     else:
