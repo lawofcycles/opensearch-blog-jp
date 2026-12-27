@@ -53,6 +53,7 @@
  "end-to-end-acknowledgements-in-data-prepper": "opensearch-data-prepper-e2e-ack",
  "enhanced-log-analysis-with-opensearch-ppl-introducing-lookup-join-and-subsearch": "79f8b40e78bd32",
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
+ "error-log-xcontentparseexception-the-malformed-json": "error-log-xcontentparseexception-the-malformed",
  "evaluating-agentic-search-in-opensearch": "evaluating-agentic-search-in-opensearch",
  "expanding-the-opensearch-community-welcoming-our-new-opensearch-ambassadors": "expanding-the-opensearch-community-welcoming-our",
  "explore-opensearch-2-19": "opensearch-2-19-explore-new-features",
