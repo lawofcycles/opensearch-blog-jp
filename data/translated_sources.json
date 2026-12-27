@@ -83,6 +83,7 @@
  "concurrent_segment_search": "opensearch-concurrent-segment-search-intro",
  "configurable-automation-for-opensearch-ml-use-cases": "configurable-automation-for-opensearch-ml-use",
  "connect-opensearch-to-private-ml-endpoints": "connect-opensearch-to-private-ml-endpoints",
+ "connecting-java-high-level-rest-client-with-opensearch-over-https": "connecting-java-high-level-rest-client-with",
  "content-compass": "content-compass",
  "correlating-security-events": "correlating-security-events",
  "creating-a-new-database-integration-with-data-prepper": "creating-a-new-database-integration-with-data",
