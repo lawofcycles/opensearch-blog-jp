@@ -30,6 +30,7 @@
  "concurrent_segment_search": "opensearch-concurrent-segment-search-intro",
  "data-prepper-2-13-brings-native-opensearch-data-streams-and-prometheus-integration": "opensearch-data-prepper-2-13-release",
  "data-prepper-2-15-brings-apache-iceberg-ingestion-and-prometheus-metrics-support": "data-prepper-2-15-brings-apache-iceberg-ingestion",
+ "data-prepper-2-17-brings-splunk-hec-compatibility-and-jdbc-source-coordination": "data-prepper-2-17-brings-splunk-hec-compatibility",
  "diving-deep-into-distributed-microservices-with-opensearch-and-opentelemetry": "opensearch-opentelemetry-microservices",
  "diving-into-opensearch-2-15": "opensearch-2-15-new-features",
  "do-more-with-less-save-up-to-3x-on-storage-with-derived-vector-source": "7ef7d7f4148522",
