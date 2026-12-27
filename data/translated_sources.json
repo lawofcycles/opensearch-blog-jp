@@ -41,6 +41,7 @@
  "enhanced-multi-vector-support-in-opensearch-knn": "opensearch-enhanced-multi-vector-knn-support",
  "evaluating-agentic-search-in-opensearch": "evaluating-agentic-search-in-opensearch",
  "explore-opensearch-2-19": "opensearch-2-19-explore-new-features",
+ "explore-opensearch-3-10": "explore-opensearch-3-10",
  "explore-opensearch-3-3": "31d013e20e2cc4",
  "explore-opensearch-3-7": "explore-opensearch-3-7",
  "faiss-byte-vector": "opensearch-faiss-byte-vector-memory",
