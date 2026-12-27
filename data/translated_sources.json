@@ -176,6 +176,7 @@
  "exploring-opensearch-vector-database-capabilities": "exploring-opensearch-vector-database-capabilities",
  "faiss-byte-vector": "opensearch-faiss-byte-vector-memory",
  "faster-vector-search-in-opensearch-avx-512-optimizations-and-the-intel-svs-engine": "faster-vector-search-in-opensearch-avx-512",
+ "feature-deep-dive-opensearch-sql-basic-queries": "feature-deep-dive-opensearch-sql-basic-queries",
  "fill-dont-write-llm-query-generation-with-opensearch-search-templates": "fill-dont-write-llm-query-generation-with",
  "finding-a-replacement-for-jsm-in-opensearch-3-0": "opensearch-jsm-replacement-3-0",
  "fine-dining-for-indices": "fine-dining-for-indices",
