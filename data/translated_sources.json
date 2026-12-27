@@ -72,6 +72,7 @@
  "error-log-invalidindexnameexception-the-illegal-name": "error-log-invalidindexnameexception-the-illegal",
  "error-log-max-file-descriptors-x-is-too-low": "error-log-max-file-descriptors-x-is-too-low",
  "error-log-max-virtual-memory-areas-vm-max_map_count-is-too-low": "error-log-max-virtual-memory-areas-vm-max_map",
+ "error-log-memory-locking-requested-but-memory-is-not-locked": "error-log-memory-locking-requested-but-memory-is",
  "error-log-no-permissions-for-clustermonitor-main-the-dashboards-lockout": "error-log-no-permissions-for-clustermonitor-main",
  "error-log-no-search-context-found-searchcontextmissingexception": "error-log-no-search-context-found",
  "error-log-node-is-closing-the-shutdown-race-condition": "error-log-node-is-closing-the-shutdown-race",
