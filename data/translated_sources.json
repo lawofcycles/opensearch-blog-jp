@@ -64,6 +64,7 @@
  "error-log-indexprimaryshardnotallocatedexception-the-red-index": "error-log-indexprimaryshardnotallocatedexception",
  "error-log-max-file-descriptors-x-is-too-low": "error-log-max-file-descriptors-x-is-too-low",
  "error-log-max-virtual-memory-areas-vm-max_map_count-is-too-low": "error-log-max-virtual-memory-areas-vm-max_map",
+ "error-log-no-search-context-found-searchcontextmissingexception": "error-log-no-search-context-found",
  "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
  "error-log-root-mapping-definition-has-unsupported-parameters": "error-log-root-mapping-definition-has-unsupported",
  "error-log-too_many_buckets_exception-the-aggregation-explosion": "error-log-too_many_buckets_exception-the",
