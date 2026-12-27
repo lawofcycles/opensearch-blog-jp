@@ -192,6 +192,7 @@
  "faster-vector-search-in-opensearch-avx-512-optimizations-and-the-intel-svs-engine": "faster-vector-search-in-opensearch-avx-512",
  "feature-deep-dive-opensearch-sql-basic-queries": "feature-deep-dive-opensearch-sql-basic-queries",
  "feature-highlight-opensearch-dashboards-notebooks": "feature-highlight-opensearch-dashboards-notebooks",
+ "feature-highlight-reporting": "feature-highlight-reporting",
  "fill-dont-write-llm-query-generation-with-opensearch-search-templates": "fill-dont-write-llm-query-generation-with",
  "finding-a-replacement-for-jsm-in-opensearch-3-0": "opensearch-jsm-replacement-3-0",
  "fine-dining-for-indices": "fine-dining-for-indices",
