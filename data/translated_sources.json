@@ -160,6 +160,7 @@
  "scaling-vector-generation-batch-ml-inference-with-opensearch-ingestion-and-ml-commons": "opensearch-scaling-vector-batch-ml-inference",
  "search-images-and-video-by-description-using-amazon-nova-multimodal-embeddings-in-opensearch": "search-images-and-video-by-description-using",
  "segment-replication": "opensearch-segment-replication",
+ "single-pane-of-glass-for-all-your-telemetry-the-opensearch-observability-stack": "single-pane-of-glass-for-all-your-telemetry-the",
  "so-you-and-your-agent-want-better-opensearch-documentation": "so-you-and-your-agent-want-better-opensearch",
  "solving-context-overflow-how-opensearch-agents-stay-smart-in-long-conversations": "solving-context-overflow-how-opensearch-agents",
  "taking-your-first-steps-towards-search-relevance": "opensearch-first-steps-search-relevance",
