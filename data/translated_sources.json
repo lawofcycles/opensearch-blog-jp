@@ -381,6 +381,7 @@
  "reducing-hybrid-query-latency-in-opensearch-3-1-with-efficient-score-collection": "reducing-hybrid-query-latency-in-opensearch-3-1",
  "registration-for-opensearchcon-2023-is-now-open": "registration-for-opensearchcon-2023-is-now-open",
  "reimagining-log-analytics-for-the-modern-enterprise": "reimagining-log-analytics-for-the-modern",
+ "release-candidate-2-0-available": "release-candidate-2-0-available",
  "remote-backed-storage": "opensearch-remote-backed-storage",
  "replacing-default-admin-credentials": "replacing-default-admin-credentials",
  "retrieve-vectors-5x-faster-with-docvalue_fields-in-opensearch": "retrieve-vectors-5x-faster-with-docvalue_fields",
