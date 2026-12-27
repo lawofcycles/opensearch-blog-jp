@@ -218,6 +218,7 @@
  "introducing-identity": "introducing-identity",
  "introducing-live-traffic-capture-and-replay-for-migrations-and-upgrades": "introducing-live-traffic-capture-and-replay-for",
  "introducing-llm-as-a-judge-scaling-search-relevance-evaluation-with-ai": "introducing-llm-as-a-judge-scaling-search",
+ "introducing-logstash-input-opensearch-plugin-for-opensearch": "introducing-logstash-input-opensearch-plugin-for",
  "introducing-mcp-in-opensearch": "37f063bd458c1b",
  "introducing-memory-retention-for-agentic-memory-in-opensearch": "introducing-memory-retention-for-agentic-memory",
  "introducing-new-opensearch-sparse-and-dense-retrieval-models": "introducing-new-opensearch-sparse-and-dense",
