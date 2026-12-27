@@ -119,6 +119,7 @@
  "reducing-false-positives-through-algorithmic-improvements": "opensearch-reducing-false-positives-algo",
  "remote-backed-storage": "opensearch-remote-backed-storage",
  "retrieve-vectors-5x-faster-with-docvalue_fields-in-opensearch": "retrieve-vectors-5x-faster-with-docvalue_fields",
+ "same-query-three-shoppers-three-different-results-agentic-search-with-opensearch": "same-query-three-shoppers-three-different-results",
  "save-up-to-2x-on-storage-with-derived-source": "derived-source-storage-savings",
  "scaling-neural-sparse-search-to-billions-of-vectors-with-approximate-search": "opensearch-seismic-sparse-ann-search",
  "scaling-vector-generation-batch-ml-inference-with-opensearch-ingestion-and-ml-commons": "opensearch-scaling-vector-batch-ml-inference",
