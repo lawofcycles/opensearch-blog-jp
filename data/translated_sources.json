@@ -17,6 +17,7 @@
  "advancing-search-with-opensearch-v3-neural-sparse-models-and-a-multilingual-retrieval-model": "opensearch-v3-neural-sparse-multilingual-model",
  "agent-ingestion-usage-in-opensearch-survey-results": "agent-ingestion-usage-in-opensearch-survey-results",
  "agentic-relevance-tuning": "agentic-relevance-tuning",
+ "aggregate-by-multiple-terms": "aggregate-by-multiple-terms",
  "alert-anomaly-visual": "alert-anomaly-visual",
  "amazon-kiro-cli-integration-log-pattern-and-data-distribution-analysis": "amazon-kiro-cli-integration-log-pattern-and-data",
  "amazon-q-cli-integration-log-pattern-and-data-distribution-analysis": "kiro-cli-opensearch-log-analysis",
