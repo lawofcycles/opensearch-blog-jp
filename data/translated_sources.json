@@ -73,6 +73,7 @@
  "error-log-no-permissions-for-clustermonitor-main-the-dashboards-lockout": "error-log-no-permissions-for-clustermonitor-main",
  "error-log-no-search-context-found-searchcontextmissingexception": "error-log-no-search-context-found",
  "error-log-node-is-closing-the-shutdown-race-condition": "error-log-node-is-closing-the-shutdown-race",
+ "error-log-nodenotconnectedexception-nonodeavailableexception-the-unreachable-cluster": "error-log-nodenotconnectedexception",
  "error-log-notclustermanagerexception-node-is-not-a-cluster-manager": "error-log-notclustermanagerexception-node-is-not",
  "error-log-outofmemoryerror-java-heap-space-the-node-crash": "error-log-outofmemoryerror-java-heap-space-the",
  "error-log-primary-shard-is-not-active-the-indexing-block": "error-log-primary-shard-is-not-active-the",
