@@ -103,6 +103,7 @@
  "develop-guideline-multiple-data-source-in-opensearch-and-plugins": "develop-guideline-multiple-data-source-in",
  "discontinuing-custom-logstash-distribution": "discontinuing-custom-logstash-distribution",
  "discussing-open-source-innovation-at-open-source-summit-north-america": "discussing-open-source-innovation-at-open-source",
+ "distributed-tracing-pipeline-with-opentelemetry": "distributed-tracing-pipeline-with-opentelemetry",
  "diving-deep-into-distributed-microservices-with-opensearch-and-opentelemetry": "opensearch-opentelemetry-microservices",
  "diving-into-opensearch-2-15": "opensearch-2-15-new-features",
  "do-more-with-less-save-up-to-3x-on-storage-with-derived-vector-source": "7ef7d7f4148522",
