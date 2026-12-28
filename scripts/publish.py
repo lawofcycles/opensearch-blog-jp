@@ -77,12 +77,18 @@ def publish(slug, no_push):
     shutil.copy(translated, article_path)
     print(f"✓ {article_path}")
 
-    # Copy images
-    if images_src.exists() and any(images_src.iterdir()):
+    # Copy only the images the article uses. Zenn counts every file under
+    # images/ against a 1000-file deploy limit, and fetch.py downloads all
+    # <img> on the page (logos, author photos), most of them unused.
+    used = set(re.findall(rf'/images/{re.escape(slug)}/([^)\s"]+)', text))
+    if images_src.exists() and used:
         images_dst.mkdir(parents=True, exist_ok=True)
+        copied = 0
         for img in images_src.iterdir():
-            shutil.copy(img, images_dst / img.name)
-        print(f"✓ {len(list(images_src.iterdir()))} images → {images_dst}")
+            if img.name in used:
+                shutil.copy(img, images_dst / img.name)
+                copied += 1
+        print(f"✓ {copied} images → {images_dst}")
 
     if checkpoint.get("url"):
         record(checkpoint["url"], slug)

@@ -56,6 +56,7 @@ scripts/daily.sh                          # 毎日のジョブ用。ログは wo
 - 台帳は git 履歴の全記事と、別リポジトリから公開された Zenn 記事 (tkykenmt さん分) から作った。`scripts/publish.py` が公開時に追記してコミットする。翻訳しない記事は `data/skip_sources.txt` に URL を 1 行ずつ書く
 - 1 記事の流れ: fetch → translator → (画像の Zenn 対応) → check → reviewer (`review.md` 最終行 `VERDICT: PASS|FIX`) → fixer (最大 2 回) → publish。エージェントは `kiro-cli chat --no-interactive --agent <name> --trust-all-tools` で動く。ログは `work/<slug>/agent-*.log`、全体ログは `work/_auto.log`
 - 公開日: `scripts/fetch.py` が元記事の `datePublished` を checkpoint に保存し、`scripts/publish.py` が front matter の `published_at` をその日付で上書きする (LLM の出力に任せない)
+- 画像の数: Zenn は `images/` 全体で 1000 ファイルを超えるとデプロイを中断し、どの記事も出なくなる。`scripts/fetch.py` はページ内の全 `<img>` (ロゴや著者写真を含む) を落とすので、`scripts/publish.py` は記事が参照する画像だけを `images/` にコピーする。上限に近づいたら Zenn のお問い合わせフォームで緩和を申請する
 - 画像: Zenn は PNG / JPEG / GIF / WebP の 3MB までしか受け付けない。3MB を超える静止画は ffmpeg で JPEG に縮め、それでも無理なもの (SVG、大きい GIF) は元 URL を直接参照する
 - 公開の上限: Zenn は直近 24 時間の投稿数に上限がある ([FAQ](https://zenn.dev/faq/rate-limit))。上限を超えて push した記事は Zenn のデプロイで飛ばされ、ファイルが再び変わるまで 404 のままになる。2026-12-27 には 1 時間で約 50 件 push し、公開されたのは 15 件だった
 - `scripts/auto.py` は翻訳した記事を 1 件ずつ main に commit だけして、実行の最後に `scripts/release.py` で 1 回にまとめて push する
